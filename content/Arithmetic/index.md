@@ -74,6 +74,8 @@ Fused FP8 4-Way Dot Product With Scaling and FP32 Accumulation
 
 使用用户提供的 ARITH 2024 正式版；与后续期刊扩展分开，不混用页码和实验结果。
 
+新增的 IEEE Transactions on Computers 2026 期刊扩展为 **Fused FP8 Many-Terms Dot Product With Scaling and FP32 Accumulation**，支持一般的多项点积，并具体评估 DOT4、DOT8 及其组合配置。[阅读期刊版全文翻译](fused-fp8-many-terms/translation_notes.md)。
+
 [原文入口](https://doi.org/10.1109/ARITH61463.2024.00016)。
 
 ### Rethinking-FP
@@ -101,3 +103,9 @@ Rethinking Floating Point Overheads for Mixed Precision DNN Accelerators
 **MX-like Tensor Core for LLM Inference with NPU Integration via Hardware-Software Co-Design Exploration**（arXiv:2610.26083v1，2026-10-19 预印本）。研究块缩放格式、权重/激活精度与硬件成本的协同探索，包含专用 MAC 模板和 SNAX NPU 集成。
 
 [全文翻译](mx-like-tensor-core/translation_notes.md) · [技术总结](mx-like-tensor-core/paper_notes.md) · [通俗讲解](mx-like-tensor-core/ELI5_notes.md) · [图表说明](mx-like-tensor-core/figs_notes.md)
+
+## 最新补充：Fused FP8 Many-Terms
+
+**Fused FP8 Many-Terms Dot Product With Scaling and FP32 Accumulation**，IEEE Transactions on Computers，75(3)，1171–1182，2026 年 3 月。比较早累加与晚累加、锚点对齐和 FP32 加法器复用，给出 3 nm 工艺下的综合与功耗评估；ARITH 2024 DOT4 译文独立保留。
+
+[全文翻译](fused-fp8-many-terms/translation_notes.md) · [技术总结](fused-fp8-many-terms/paper_notes.md) · [通俗讲解](fused-fp8-many-terms/ELI5_notes.md) · [图表说明](fused-fp8-many-terms/figs_notes.md)

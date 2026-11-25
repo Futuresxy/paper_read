@@ -59,3 +59,7 @@ title: Paper Notes
 ## Ten-Four v4 更新
 
 [阅读 v4 全文翻译](Architecture/ten-four-v4/translation_notes.md) · [各版本阅读目录](Architecture/ten-four-versions.md)。基于 2026-11-09 的 v4 PDF，新增 FEDP-2K、端到端应用评估与 LNSF4 案例；使用 OpenAI 官方 API 翻译与解读，v3 和旧版独立保留。
+
+## Fused FP8 Many-Terms 点积
+
+[阅读期刊版全文翻译](Arithmetic/fused-fp8-many-terms/translation_notes.md)：IEEE Transactions on Computers 2026 年论文，涵盖多项 FP8 融合点积、缩放、FP32 早/晚累加与 3 nm 综合评估。[ARITH 2024 DOT4 译文](Arithmetic/fused-fp8-dot4/translation_notes.md) 独立保留。

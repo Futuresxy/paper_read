@@ -55,3 +55,7 @@ title: Paper Notes
 ## Ten-Four v3 更新
 
 [阅读新版 v3 全文翻译](Architecture/ten-four-v3/translation_notes.md) · [新旧版本并存目录](Architecture/ten-four-versions.md)。旧版链接和文件保持原样。
+
+## Ten-Four v4 更新
+
+[阅读 v4 全文翻译](Architecture/ten-four-v4/translation_notes.md) · [各版本阅读目录](Architecture/ten-four-versions.md)。基于 2026-11-09 的 v4 PDF，新增 FEDP-2K、端到端应用评估与 LNSF4 案例；使用 OpenAI 官方 API 翻译与解读，v3 和旧版独立保留。

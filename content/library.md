@@ -142,3 +142,9 @@ arXiv:2511.10909v1 作者稿。
 ## Ten-Four v3
 
 [新旧版本目录](Architecture/ten-four-versions.md) · [全文翻译](Architecture/ten-four-v3/translation_notes.md) · [技术总结](Architecture/ten-four-v3/paper_notes.md) · [通俗讲解](Architecture/ten-four-v3/ELI5_notes.md) · [图表说明](Architecture/ten-four-v3/figs_notes.md)
+
+## Ten-Four v4
+
+arXiv:2512.00053v4（2026-11-09）。OpenAI 官方 API，gpt-6.1-sol。
+
+[各版本阅读目录](Architecture/ten-four-versions.md) · [全文翻译](Architecture/ten-four-v4/translation_notes.md) · [技术总结](Architecture/ten-four-v4/paper_notes.md) · [通俗讲解](Architecture/ten-four-v4/ELI5_notes.md) · [图表说明](Architecture/ten-four-v4/figs_notes.md)

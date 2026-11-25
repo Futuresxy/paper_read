@@ -146,6 +146,11 @@ def _to_responses_content(content):
     return items
 
 
+def _is_openai_reasoning_model(model_name):
+    normalized = model_name.strip().lower()
+    return normalized.startswith(("gpt-5", "gpt-6", "o1", "o3", "o4"))
+
+
 def _build_responses_payload(messages, model_name, json_mode):
     instructions = []
     input_items = []
@@ -171,9 +176,12 @@ def _build_responses_payload(messages, model_name, json_mode):
     payload = {
         "model": model_name,
         "input": input_items,
-        "temperature": 0.3,
         "store": False,
     }
+    if _is_openai_reasoning_model(model_name):
+        payload["reasoning"] = {"effort": config.MODEL_REASONING_EFFORT}
+    else:
+        payload["temperature"] = 0.3
     if instructions:
         payload["instructions"] = "\n\n".join(instructions)
     if json_mode:
@@ -185,8 +193,11 @@ def _build_chat_payload(messages, model_name, json_mode):
     payload = {
         "model": model_name,
         "messages": _strip_cache_control(messages),
-        "temperature": 0.3,
     }
+    if _is_openai_reasoning_model(model_name):
+        payload["reasoning_effort"] = config.MODEL_REASONING_EFFORT
+    else:
+        payload["temperature"] = 0.3
     if json_mode:
         payload["response_format"] = {"type": "json_object"}
     if model_name.strip().lower() == "glm-5.3":

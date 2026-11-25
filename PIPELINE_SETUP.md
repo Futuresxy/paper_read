@@ -48,7 +48,7 @@ OPENAI_API_KEY=REPLACE_WITH_YOUR_OPENAI_API_KEY
 
 填写账户可用的实际模型 ID；`model_image` 必须支持图片输入，可以与文本模型相同。若已配置独立的 `IMAGE_API_KEY`、`IMAGE_BASE_URL`、`IMAGE_WIRE_API`，也应同步修改或移除，让图片请求使用同一供应商。MinerU 的 PDF 解析配置独立于模型供应商。
 
-这份配置说明基于当前代码的协议支持，尚未使用用户的 OpenAI API 凭据验证。客户端目前固定发送 `temperature=0.3`，选择不支持该参数的推理模型时还需适配请求参数。标准 API 凭据通过环境变量加载，参见 [OpenAI Docs：API 认证](https://developers.openai.com/api/reference/overview#authentication)。
+已使用 OpenAI 官方 Chat Completions API 和 `gpt-6.1-sol` 验证文本翻译、图片输入与 JSON 输出。客户端对 GPT-5、GPT-6 和 o1/o3/o4 推理模型省略 `temperature`，并根据 `MODEL_REASONING_EFFORT` 设置推理强度；Responses 协议使用对应的 `reasoning.effort` 参数。标准 API 凭据通过环境变量加载，参见 [OpenAI Docs：API 认证](https://developers.openai.com/api/reference/overview#authentication)。
 
 当前 Codex 会话的登录不会自动成为本项目的 API 凭据。若希望应用使用 ChatGPT 计划额度，需要单独集成官方 [Sign in with ChatGPT](https://developers.openai.com/siwc/quickstart) 授权流程；本项目尚未实现该登录方式。不要将登录缓存中的令牌复制进 `.env`。
 

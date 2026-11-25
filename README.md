@@ -16,7 +16,7 @@ bash scripts/run_paper_pipeline.sh papers/your-paper.pdf \
   --publish
 ```
 
-这条命令会依次调用 MinerU、GLM-5.3 和 GLM-5V-Turbo，生成笔记后提交到 GitHub，并触发 GitHub Pages 部署。首次运行前按 [PIPELINE_SETUP.md](PIPELINE_SETUP.md) 填写本地 `.env`。
+这条命令会依次调用 MinerU 和 `.env` 配置的文本、视觉模型，生成笔记后提交到 GitHub，并触发 GitHub Pages 部署。首次运行前按 [PIPELINE_SETUP.md](PIPELINE_SETUP.md) 填写本地 `.env`；支持已验证的 OpenAI 官方 API 配置。
 
 ## 自动生成论文翻译与笔记
 

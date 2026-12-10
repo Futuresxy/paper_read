@@ -63,3 +63,7 @@ title: Paper Notes
 ## Fused FP8 Many-Terms 点积
 
 [阅读期刊版全文翻译](Arithmetic/fused-fp8-many-terms/translation_notes.md)：IEEE Transactions on Computers 2026 年论文，涵盖多项 FP8 融合点积、缩放、FP32 早/晚累加与 3 nm 综合评估。[ARITH 2024 DOT4 译文](Arithmetic/fused-fp8-dot4/translation_notes.md) 独立保留。
+
+## 毕业设计：MiniFloat-NN 与 ExSdotp
+
+[阅读全文翻译](毕业设计/minifloat-nn-exsdotp/translation_notes.md) · [毕业设计分类目录](毕业设计/index.md)。ARITH 2022 论文，研究低精度训练的 RISC-V ISA 扩展、扩展精度融合点积与 SIMD 多核集群集成。

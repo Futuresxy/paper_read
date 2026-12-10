@@ -149,3 +149,11 @@ arXiv:2511.10909v1 作者稿。
 arXiv:2512.00053v4（2026-11-09）。OpenAI 官方 API，gpt-6.1-sol。
 
 [各版本阅读目录](Architecture/ten-four-versions.md) · [全文翻译](Architecture/ten-four-v4/translation_notes.md) · [技术总结](Architecture/ten-four-v4/paper_notes.md) · [通俗讲解](Architecture/ten-four-v4/ELI5_notes.md) · [图表说明](Architecture/ten-four-v4/figs_notes.md)
+
+## 毕业设计
+
+[分类阅读目录](毕业设计/index.md)
+
+| 论文 | 已有报告 |
+| --- | --- |
+| MiniFloat-NN and ExSdotp: An ISA Extension and a Modular Open Hardware Unit for Low-Precision Training on RISC-V Cores（ARITH 2022） | [全文翻译](<毕业设计/minifloat-nn-exsdotp/translation_notes.md>) · [技术总结](<毕业设计/minifloat-nn-exsdotp/paper_notes.md>) · [通俗讲解](<毕业设计/minifloat-nn-exsdotp/ELI5_notes.md>) · [图表说明](<毕业设计/minifloat-nn-exsdotp/figs_notes.md>) |

@@ -5,7 +5,7 @@ description: 按分类浏览所有已有论文报告，包括早期翻译与解�
 
 # 全部论文与历史笔记
 
-共 69 个论文条目、279 份现有报告，按原有分类保留。跨分类重复论文按原位置列出；部分早期论文没有全文翻译，下面只链接已经存在的报告。
+共 73 个论文条目、295 份现有报告，按原有分类保留。跨分类重复论文按原位置列出；部分早期论文没有全文翻译，下面只链接已经存在的报告。
 
 [DAC 合集的研究内容与阅读路线](DAC/index.md) · [返回首页](index.md)
 
@@ -157,3 +157,9 @@ arXiv:2512.00053v4（2026-11-09）。OpenAI 官方 API，gpt-6.1-sol。
 | 论文 | 已有报告 |
 | --- | --- |
 | MiniFloat-NN and ExSdotp: An ISA Extension and a Modular Open Hardware Unit for Low-Precision Training on RISC-V Cores（ARITH 2022） | [全文翻译](<毕业设计/minifloat-nn-exsdotp/translation_notes.md>) · [技术总结](<毕业设计/minifloat-nn-exsdotp/paper_notes.md>) · [通俗讲解](<毕业设计/minifloat-nn-exsdotp/ELI5_notes.md>) · [图表说明](<毕业设计/minifloat-nn-exsdotp/figs_notes.md>) |
+
+## Joule is FLOP：GPU 功耗墙与内核调度
+
+2026 年 arXiv v1 预印本：物理路径能耗建模、PSoL 差距分解、TMEM 轮转与跨芯粒调度。
+
+[全文翻译](Architecture/joule-is-flop/translation_notes.md) · [技术总结](Architecture/joule-is-flop/paper_notes.md) · [通俗讲解](Architecture/joule-is-flop/ELI5_notes.md) · [图表说明](Architecture/joule-is-flop/figs_notes.md)

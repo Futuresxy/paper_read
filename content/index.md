@@ -67,3 +67,7 @@ title: Paper Notes
 ## 毕业设计：MiniFloat-NN 与 ExSdotp
 
 [阅读全文翻译](毕业设计/minifloat-nn-exsdotp/translation_notes.md) · [毕业设计分类目录](毕业设计/index.md)。ARITH 2022 论文，研究低精度训练的 RISC-V ISA 扩展、扩展精度融合点积与 SIMD 多核集群集成。
+
+## 最新论文：Joule is FLOP
+
+[阅读全文翻译](Architecture/joule-is-flop/translation_notes.md) · [技术总结](Architecture/joule-is-flop/paper_notes.md)。arXiv:2611.32440v1（2026-11-24），研究 GPU 功耗墙下的数据搬运节能、稳态频率与内核优化；当前 GPT 直接完成翻译与解读。

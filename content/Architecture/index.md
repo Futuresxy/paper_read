@@ -19,3 +19,9 @@ TensorForge: Synthesis-Backed Design Space Exploration of Multi-Precision Tensor
 ## Ten-Four v3 与旧版并存
 
 [新旧版本目录](ten-four-versions.md) · [v3 全文翻译](ten-four-v3/translation_notes.md)。新版采用 arXiv:2512.00053v3（2026-06-11）。
+
+## Joule is FLOP（2026 预印本）
+
+GPU 功耗墙下的能耗—频率耦合、PSoL 性能上限、全 TMEM 宽计算块与功率感知调度；涵盖 B200、H100 NVL、RTX PRO 6000 及融合 Mega-MoE。
+
+[全文翻译](joule-is-flop/translation_notes.md) · [技术总结](joule-is-flop/paper_notes.md) · [通俗讲解](joule-is-flop/ELI5_notes.md) · [图表说明](joule-is-flop/figs_notes.md)
